@@ -1,0 +1,32 @@
+{
+  "Small": {
+    "architecture": "R48BZS",
+    "step": 18250,
+    "delay_samples": 128,
+    "weights_sha256": "2f00d1737ae17903b94ddc80fcfbae293d675bf7c2abd00699eb9ae94cfbb7e9"
+  },
+  "Medium": {
+    "architecture": "R48BZ",
+    "step": 25000,
+    "delay_samples": 128,
+    "weights_sha256": "7635b9e4b1744eb9172c851f32057224e328ad52c1de229dfa9b6817a4a3c2de"
+  },
+  "Quality": {
+    "architecture": "R48B",
+    "step": 25000,
+    "delay_samples": 1024,
+    "weights_sha256": "aa95e707bcb352d14a12f60cf6562ac61c8f83202f2e9286c4acae3aff458032"
+  },
+  "StemGenRT 0.7.0": {
+    "score_source": "Archived measurements verified by a complete CPU replay",
+    "delay_samples": 128,
+    "onnx_sha256": "0a49388dd2a47986ab9a161c8764c22853b4d601c188ac052eb530f076d513c7",
+    "replayed_songs": 50,
+    "replay_max_abs_diff_db": 0.0
+  },
+  "DeFormer-S": {
+    "version": "1.0.0",
+    "checkpoint_sha256": "b29e871046261030f0d8a589d7d5f6db57b5779897cd9c0c4ede0c9f18dd2718",
+    "revision": "5adac7a7b51dab825457565a207fcfaae3d838cd"
+  }
+}

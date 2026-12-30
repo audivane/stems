@@ -1,0 +1,221 @@
+{
+  "recorded_subset": {
+    "scores": {
+      "small": {
+        "medians": {
+          "drums": 7.871,
+          "bass": 2.541,
+          "vocals": 5.445,
+          "guitar": 0.572,
+          "piano": 3.584,
+          "other": 0.864,
+          "fold": 6.977
+        },
+        "four": 5.708,
+        "six": 3.479
+      },
+      "medium": {
+        "medians": {
+          "drums": 8.492,
+          "bass": 2.621,
+          "vocals": 5.869,
+          "guitar": 0.638,
+          "piano": 4.851,
+          "other": 1.059,
+          "fold": 7.811
+        },
+        "four": 6.198,
+        "six": 3.922
+      },
+      "quality": {
+        "medians": {
+          "drums": 8.576,
+          "bass": 2.554,
+          "vocals": 6.167,
+          "guitar": 0.471,
+          "piano": 4.195,
+          "other": 0.765,
+          "fold": 7.861
+        },
+        "four": 6.29,
+        "six": 3.788
+      },
+      "stemgenrt": {
+        "medians": {
+          "drums": 5.647,
+          "bass": 2.455,
+          "vocals": 6.108,
+          "fold": 6.831
+        },
+        "four": 5.26
+      },
+      "deformer_s": {
+        "medians": {
+          "drums": 14.619,
+          "bass": 10.857,
+          "vocals": 14.7,
+          "guitar": 7.456,
+          "piano": 12.93,
+          "other": 9.854,
+          "fold": 14.144
+        },
+        "four": 13.58,
+        "six": 11.736
+      },
+      "deformer_m": {
+        "medians": {
+          "drums": 15.647,
+          "bass": 11.296,
+          "vocals": 15.453,
+          "guitar": 8.008,
+          "piano": 13.694,
+          "other": 8.577,
+          "fold": 13.799
+        },
+        "four": 14.049,
+        "six": 12.113
+      }
+    },
+    "paired": {
+      "small minus stemgenrt": {
+        "layout": "four",
+        "percentile95": [
+          -0.274,
+          1.496
+        ],
+        "valid_draws": 10000
+      },
+      "medium minus stemgenrt": {
+        "layout": "four",
+        "percentile95": [
+          0.107,
+          2.486
+        ],
+        "valid_draws": 10000
+      },
+      "quality minus stemgenrt": {
+        "layout": "four",
+        "percentile95": [
+          0.147,
+          2.662
+        ],
+        "valid_draws": 10000
+      },
+      "deformer_s minus quality": {
+        "layout": "six",
+        "percentile95": [
+          6.898,
+          9.508
+        ],
+        "valid_draws": 9994
+      },
+      "deformer_m minus quality": {
+        "layout": "six",
+        "percentile95": [
+          7.047,
+          10.343
+        ],
+        "valid_draws": 9994
+      }
+    }
+  },
+  "development": {
+    "scores": {
+      "small": {
+        "medians": {
+          "drums": 5.912,
+          "bass": 4.544,
+          "vocals": 7.896,
+          "guitar": 1.104,
+          "piano": 2.361,
+          "other": 0.868,
+          "fold": 4.725
+        },
+        "four": 5.769,
+        "six": 3.781
+      },
+      "medium": {
+        "medians": {
+          "drums": 6.324,
+          "bass": 4.983,
+          "vocals": 8.378,
+          "guitar": 1.134,
+          "piano": 2.319,
+          "other": 0.692,
+          "fold": 5.491
+        },
+        "four": 6.294,
+        "six": 3.972
+      },
+      "quality": {
+        "medians": {
+          "drums": 6.864,
+          "bass": 5.224,
+          "vocals": 8.944,
+          "guitar": 1.327,
+          "piano": 2.292,
+          "other": 0.802,
+          "fold": 5.464
+        },
+        "four": 6.624,
+        "six": 4.242
+      },
+      "stemgenrt": {
+        "medians": {
+          "drums": 4.518,
+          "bass": 3.45,
+          "vocals": 6.592,
+          "fold": 0.456
+        },
+        "four": 3.754
+      },
+      "deformer_s": {
+        "medians": {
+          "drums": 14.081,
+          "bass": 13.646,
+          "vocals": 16.35,
+          "guitar": 6.553,
+          "piano": 8.239,
+          "other": 3.202,
+          "fold": 10.719
+        },
+        "four": 13.699,
+        "six": 10.345
+      }
+    },
+    "paired": {
+      "small minus stemgenrt": {
+        "layout": "four",
+        "percentile95": [
+          1.496,
+          2.684
+        ],
+        "valid_draws": 10000
+      },
+      "medium minus stemgenrt": {
+        "layout": "four",
+        "percentile95": [
+          1.977,
+          3.219
+        ],
+        "valid_draws": 10000
+      },
+      "quality minus stemgenrt": {
+        "layout": "four",
+        "percentile95": [
+          2.217,
+          3.435
+        ],
+        "valid_draws": 10000
+      },
+      "deformer_s minus quality": {
+        "layout": "six",
+        "percentile95": [
+          5.45,
+          7.276
+        ],
+        "valid_draws": 10000
+      }
+    }
+  }
+}

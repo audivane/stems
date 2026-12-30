@@ -1,0 +1,104 @@
+{
+  "rate": 44100,
+  "hop": 128,
+  "warmup": 128,
+  "count": 1024,
+  "models": {
+    "stemgenrt": {
+      "version": "1.26.0",
+      "measured_frames": 128,
+      "runs": [
+        {
+          "seconds": 4.760948,
+          "p50_ms": 4.43481,
+          "p95_ms": 5.42311,
+          "late_calls": 1024
+        },
+        {
+          "seconds": 5.19218,
+          "p50_ms": 4.58601,
+          "p95_ms": 7.03021,
+          "late_calls": 1024
+        },
+        {
+          "seconds": 5.009662,
+          "p50_ms": 4.54311,
+          "p95_ms": 5.56211,
+          "late_calls": 1024
+        }
+      ]
+    },
+    "small": {
+      "version": "1.0.0",
+      "measured_frames": 128,
+      "runs": [
+        {
+          "seconds": 0.631186,
+          "p50_ms": 0.61318,
+          "p95_ms": 0.63314,
+          "late_calls": 0
+        },
+        {
+          "seconds": 0.632958,
+          "p50_ms": 0.61157,
+          "p95_ms": 0.63616,
+          "late_calls": 0
+        },
+        {
+          "seconds": 0.629832,
+          "p50_ms": 0.61195,
+          "p95_ms": 0.63273,
+          "late_calls": 0
+        }
+      ]
+    },
+    "medium": {
+      "version": "1.0.0",
+      "measured_frames": 128,
+      "runs": [
+        {
+          "seconds": 3.040278,
+          "p50_ms": 2.63066,
+          "p95_ms": 4.04597,
+          "late_calls": 349
+        },
+        {
+          "seconds": 2.719442,
+          "p50_ms": 2.58786,
+          "p95_ms": 2.98738,
+          "late_calls": 139
+        },
+        {
+          "seconds": 2.678812,
+          "p50_ms": 2.53892,
+          "p95_ms": 2.93139,
+          "late_calls": 80
+        }
+      ]
+    },
+    "quality": {
+      "version": "1.0.0",
+      "measured_frames": 1024,
+      "runs": [
+        {
+          "seconds": 3.192333,
+          "p50_ms": 2.97554,
+          "p95_ms": 3.94008,
+          "late_calls": 548
+        },
+        {
+          "seconds": 2.7987,
+          "p50_ms": 2.64879,
+          "p95_ms": 3.09735,
+          "late_calls": 175
+        },
+        {
+          "seconds": 2.769933,
+          "p50_ms": 2.63673,
+          "p95_ms": 3.02406,
+          "late_calls": 153
+        }
+      ]
+    }
+  }
+}

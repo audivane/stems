@@ -1,0 +1,28 @@
+[build-system]
+requires = ["maturin>=1.12,<2"]
+build-backend = "maturin"
+
+[project]
+name = "audivane-stems"
+version = "1.0.0"
+description = "Separate stereo music into four or six stems with Audivane's native CPU engine."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23", "soundfile>=0.12"]
+
+[project.urls]
+Source = "https://github.com/audivane/stems"
+Models = "https://huggingface.co/Audivane/stems-v1"
+
+[project.scripts]
+audivane-stems = "audivane_stems.__main__:main"
+
+[tool.maturin]
+strip = true
+exclude = [".github/**", "docs/**", "RELEASING.md"]
+python-source = "python"
+module-name = "audivane_stems._native"
+include = [
+    { path = "tests/*.py", format = "sdist" },
+    { path = "tools/sync_engine.py", format = "sdist" },
+]

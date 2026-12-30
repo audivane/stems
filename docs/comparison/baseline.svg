@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="322" viewBox="0 0 840 322" role="img" aria-labelledby="title desc">
+<title id="title">Where Small gained and lost ground</title><desc id="desc">Change in median SDR vs StemGenRT 0.7  /  Four stems, 18 recordings</desc>
+<rect width="840" height="322" rx="16" fill="#131b28"/>
+<g font-family="Inter, DejaVu Sans, sans-serif">
+<text x="26" y="38" fill="#f4f5fa" font-size="23" font-weight="700" text-anchor="start">Where Small gained and lost ground</text>
+<text x="26" y="66" fill="#b9c6da" font-size="16" font-weight="400" text-anchor="start">Change in median SDR vs StemGenRT 0.7  /  Four stems, 18 recordings</text>
+<path d="M227.00 118V274" stroke="#344152"/>
+<text x="227" y="103" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">-1 dB</text>
+<path d="M367.00 118V274" stroke="#b9c6da"/>
+<text x="367" y="103" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<path d="M507.00 118V274" stroke="#344152"/>
+<text x="507" y="103" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">+1 dB</text>
+<path d="M647.00 118V274" stroke="#344152"/>
+<text x="647" y="103" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">+2 dB</text>
+<text x="26" y="142" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="start">Drums</text>
+<rect x="367.00" y="130.00" width="311.36" height="14" rx="4" fill="#5adebe"/>
+<text x="809" y="143" fill="#5adebe" font-size="17" font-weight="700" text-anchor="end">+2.224</text>
+<text x="26" y="182" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="start">Bass</text>
+<rect x="367.00" y="170.00" width="12.04" height="14" rx="4" fill="#5adebe"/>
+<text x="809" y="183" fill="#5adebe" font-size="17" font-weight="700" text-anchor="end">+0.086</text>
+<text x="26" y="222" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="start">Vocals</text>
+<rect x="274.18" y="210.00" width="92.82" height="14" rx="4" fill="#ffc382"/>
+<text x="809" y="223" fill="#ffc382" font-size="17" font-weight="700" text-anchor="end">-0.663</text>
+<text x="26" y="262" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="start">Other (folded)</text>
+<rect x="367.00" y="250.00" width="20.44" height="14" rx="4" fill="#5adebe"/>
+<text x="809" y="263" fill="#5adebe" font-size="17" font-weight="700" text-anchor="end">+0.146</text>
+<text x="355" y="301" fill="#ffc382" font-size="15" font-weight="400" text-anchor="end">StemGenRT ahead</text>
+<text x="379" y="301" fill="#5adebe" font-size="15" font-weight="400" text-anchor="start">Small ahead</text>
+</g></svg>

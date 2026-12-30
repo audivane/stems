@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="422" viewBox="0 0 840 422" role="img" aria-labelledby="title desc">
+<title id="title">Separation on the same 18 recordings</title><desc id="desc">Stereo SDR in dB  /  Higher is better  /  Both columns use the same scale</desc>
+<rect width="840" height="422" rx="16" fill="#131b28"/>
+<g font-family="Inter, DejaVu Sans, sans-serif">
+<text x="26" y="38" fill="#f4f5fa" font-size="23" font-weight="700" text-anchor="start">Separation on the same 18 recordings</text>
+<text x="26" y="66" fill="#b9c6da" font-size="16" font-weight="400" text-anchor="start">Stereo SDR in dB  /  Higher is better  /  Both columns use the same scale</text>
+<text x="198" y="111" fill="#75afff" font-size="17" font-weight="700" text-anchor="start">Four stems</text>
+<path d="M198.00 123V381" stroke="#344152"/>
+<text x="198" y="403" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<path d="M268.00 123V381" stroke="#344152"/>
+<text x="268" y="403" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">5</text>
+<path d="M338.00 123V381" stroke="#344152"/>
+<text x="338" y="403" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">10</text>
+<path d="M408.00 123V381" stroke="#344152"/>
+<text x="408" y="403" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">15</text>
+<text x="26" y="149" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="start">StemGenRT 0.7</text>
+<rect x="198.00" y="138.00" width="73.64" height="12" rx="4" fill="#75afff"/>
+<text x="486" y="149" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="end">5.260</text>
+<text x="26" y="188" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="start">Small</text>
+<rect x="198.00" y="177.00" width="79.91" height="12" rx="4" fill="#75afff"/>
+<text x="486" y="188" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="end">5.708</text>
+<text x="26" y="227" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="start">Medium</text>
+<rect x="198.00" y="216.00" width="86.77" height="12" rx="4" fill="#75afff"/>
+<text x="486" y="227" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="end">6.198</text>
+<text x="26" y="266" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="start">Quality</text>
+<rect x="198.00" y="255.00" width="88.06" height="12" rx="4" fill="#75afff"/>
+<text x="486" y="266" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="end">6.290</text>
+<text x="26" y="326" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="start">DeFormer-S</text>
+<rect x="198.00" y="315.00" width="190.12" height="12" rx="4" fill="#75afff"/>
+<text x="486" y="326" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="end">13.580</text>
+<text x="26" y="365" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="start">DeFormer-M</text>
+<rect x="198.00" y="354.00" width="196.69" height="12" rx="4" fill="#75afff"/>
+<text x="486" y="365" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="end">14.049</text>
+<text x="522" y="111" fill="#5adebe" font-size="17" font-weight="700" text-anchor="start">Six stems</text>
+<path d="M522.00 123V381" stroke="#344152"/>
+<text x="522" y="403" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<path d="M592.00 123V381" stroke="#344152"/>
+<text x="592" y="403" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">5</text>
+<path d="M662.00 123V381" stroke="#344152"/>
+<text x="662" y="403" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">10</text>
+<path d="M732.00 123V381" stroke="#344152"/>
+<text x="732" y="403" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">15</text>
+<text x="531" y="149" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="start">Four outputs only</text>
+<rect x="522.00" y="177.00" width="48.71" height="12" rx="4" fill="#5adebe"/>
+<text x="810" y="188" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="end">3.479</text>
+<rect x="522.00" y="216.00" width="54.91" height="12" rx="4" fill="#5adebe"/>
+<text x="810" y="227" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="end">3.922</text>
+<rect x="522.00" y="255.00" width="53.03" height="12" rx="4" fill="#5adebe"/>
+<text x="810" y="266" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="end">3.788</text>
+<rect x="522.00" y="315.00" width="164.30" height="12" rx="4" fill="#5adebe"/>
+<text x="810" y="326" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="end">11.736</text>
+<rect x="522.00" y="354.00" width="169.58" height="12" rx="4" fill="#5adebe"/>
+<text x="810" y="365" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="end">12.113</text>
+<rect x="26.00" y="290.50" width="788.00" height="1" rx="0.5" fill="#344152"/>
+</g></svg>

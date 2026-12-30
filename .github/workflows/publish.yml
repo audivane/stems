@@ -1,0 +1,76 @@
+name: Build and publish audivane-stems
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Expected package version (e.g. 1.0.0)
+        required: true
+        type: string
+      publish:
+        description: Upload to production PyPI
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency: pypi-release
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check version and build from the source distribution
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          python - <<'PY'
+          import os, tomllib
+          from pathlib import Path
+          for file, section in [('pyproject.toml', 'project'), ('Cargo.toml', 'package')]:
+              if tomllib.loads(Path(file).read_text())[section]['version'] != os.environ['VERSION']:
+                  raise SystemExit(f'Version mismatch in {file}')
+          PY
+          python -m pip install 'maturin>=1.12,<2' ziglang==0.14.1 twine auditwheel
+          export RUSTFLAGS="--remap-path-prefix=$HOME=/build"
+          maturin build --release --locked --sdist --zig --compatibility manylinux_2_17 --out dist -i python
+          twine check --strict dist/*
+          auditwheel show dist/*.whl
+      - name: Test installed wheel
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          python -m venv .venv
+          source .venv/bin/activate
+          python -m pip install dist/*.whl pytest
+          python -m pip check
+          test "$(audivane-stems --version)" = "audivane-stems $VERSION"
+          python -I -m pytest -q tests
+      - uses: actions/upload-artifact@v4
+        with:
+          name: distributions
+          path: dist/
+          if-no-files-found: error
+
+  publish:
+    needs: build
+    if: inputs.publish && github.repository == 'audivane/stems' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    environment:
+      name: pypi
+      url: https://pypi.org/project/audivane-stems/
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: distributions
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1

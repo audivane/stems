@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="336" viewBox="0 0 840 336" role="img" aria-labelledby="title desc">
+<title id="title">How much did attention help?</title><desc id="desc">Loss in six-stem SDR after disabling each path in Quality  /  75 mixes</desc>
+<rect width="840" height="336" rx="16" fill="#131b28"/>
+<g font-family="Inter, DejaVu Sans, sans-serif">
+<text x="26" y="38" fill="#f4f5fa" font-size="23" font-weight="700" text-anchor="start">How much did attention help?</text>
+<text x="26" y="66" fill="#b9c6da" font-size="16" font-weight="400" text-anchor="start">Loss in six-stem SDR after disabling each path in Quality  /  75 mixes</text>
+<path d="M260.00 119V279" stroke="#344152"/>
+<text x="260" y="103" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<path d="M402.00 119V279" stroke="#344152"/>
+<text x="402.0" y="103" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">0.5</text>
+<path d="M544.00 119V279" stroke="#344152"/>
+<text x="544" y="103" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">1</text>
+<path d="M686.00 119V279" stroke="#344152"/>
+<text x="686.0" y="103" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">1.5</text>
+<text x="26" y="144" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="start">Joint attention</text>
+<rect x="324.47" y="137.50" width="147.40" height="3" rx="1.5" fill="#5adebe"/>
+<path d="M324.47 131V147" stroke="#5adebe"/>
+<path d="M471.86 131V147" stroke="#5adebe"/>
+<circle cx="427.28" cy="139" r="7" fill="#5adebe"/>
+<text x="814" y="145" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="end">0.589 dB</text>
+<text x="26" y="185" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="start">Within-group attention</text>
+<rect x="313.39" y="178.50" width="145.41" height="3" rx="1.5" fill="#5adebe"/>
+<path d="M313.39 172V188" stroke="#5adebe"/>
+<path d="M458.80 172V188" stroke="#5adebe"/>
+<circle cx="425.29" cy="180" r="7" fill="#5adebe"/>
+<text x="814" y="186" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="end">0.582 dB</text>
+<text x="26" y="226" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="start">Both passes</text>
+<rect x="381.27" y="219.50" width="200.22" height="3" rx="1.5" fill="#5adebe"/>
+<path d="M381.27 213V229" stroke="#5adebe"/>
+<path d="M581.49 213V229" stroke="#5adebe"/>
+<circle cx="507.65" cy="221" r="7" fill="#5adebe"/>
+<text x="814" y="227" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="end">0.872 dB</text>
+<text x="26" y="267" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="start">Joint + ownership</text>
+<rect x="454.54" y="260.50" width="197.38" height="3" rx="1.5" fill="#5adebe"/>
+<path d="M454.54 254V270" stroke="#5adebe"/>
+<path d="M651.92 254V270" stroke="#5adebe"/>
+<circle cx="588.87" cy="262" r="7" fill="#5adebe"/>
+<text x="814" y="268" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="end">1.158 dB</text>
+<text x="26" y="311" fill="#b9c6da" font-size="16" font-weight="400" text-anchor="start">Points show the drop in score. Lines show paired 95% bootstrap intervals.</text>
+</g></svg>

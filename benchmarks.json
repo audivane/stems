@@ -1,0 +1,155 @@
+{
+  "sample_rate_hz": 44100,
+  "hop_frames": 128,
+  "metric": "Stereo SDR (dB), mean of active stem medians, guitar and piano folded into Other for four stems",
+  "panels": {
+    "development": 75,
+    "recorded_subset": 18
+  },
+  "models": {
+    "small": {
+      "architecture": "R48BZS",
+      "alignment_frames": 128,
+      "development": {
+        "four": 5.769,
+        "six": 3.781,
+        "by_stem": {
+          "drums": 5.912,
+          "bass": 4.544,
+          "vocals": 7.896,
+          "guitar": 1.104,
+          "piano": 2.361,
+          "other": 0.868,
+          "fold": 4.725
+        },
+        "active_counts": {
+          "drums": 52,
+          "bass": 44,
+          "vocals": 42,
+          "guitar": 42,
+          "piano": 39,
+          "other": 48,
+          "fold": 54
+        }
+      },
+      "recorded_subset": {
+        "four": 5.708,
+        "six": 3.479,
+        "by_stem": {
+          "drums": 7.871,
+          "bass": 2.541,
+          "vocals": 5.445,
+          "guitar": 0.572,
+          "piano": 3.584,
+          "other": 0.864,
+          "fold": 6.977
+        },
+        "active_counts": {
+          "drums": 9,
+          "bass": 10,
+          "vocals": 8,
+          "guitar": 16,
+          "piano": 15,
+          "other": 6,
+          "fold": 12
+        }
+      }
+    },
+    "medium": {
+      "architecture": "R48BZ",
+      "alignment_frames": 128,
+      "development": {
+        "four": 6.294,
+        "six": 3.972,
+        "by_stem": {
+          "drums": 6.324,
+          "bass": 4.983,
+          "vocals": 8.378,
+          "guitar": 1.134,
+          "piano": 2.319,
+          "other": 0.692,
+          "fold": 5.491
+        },
+        "active_counts": {
+          "drums": 52,
+          "bass": 44,
+          "vocals": 42,
+          "guitar": 42,
+          "piano": 39,
+          "other": 48,
+          "fold": 54
+        }
+      },
+      "recorded_subset": {
+        "four": 6.198,
+        "six": 3.922,
+        "by_stem": {
+          "drums": 8.492,
+          "bass": 2.621,
+          "vocals": 5.869,
+          "guitar": 0.638,
+          "piano": 4.851,
+          "other": 1.059,
+          "fold": 7.811
+        },
+        "active_counts": {
+          "drums": 9,
+          "bass": 10,
+          "vocals": 8,
+          "guitar": 16,
+          "piano": 15,
+          "other": 6,
+          "fold": 12
+        }
+      }
+    },
+    "quality": {
+      "architecture": "R48B",
+      "alignment_frames": 1024,
+      "development": {
+        "four": 6.624,
+        "six": 4.242,
+        "by_stem": {
+          "drums": 6.864,
+          "bass": 5.224,
+          "vocals": 8.944,
+          "guitar": 1.327,
+          "piano": 2.292,
+          "other": 0.802,
+          "fold": 5.464
+        },
+        "active_counts": {
+          "drums": 52,
+          "bass": 44,
+          "vocals": 42,
+          "guitar": 42,
+          "piano": 39,
+          "other": 48,
+          "fold": 54
+        }
+      },
+      "recorded_subset": {
+        "four": 6.29,
+        "six": 3.788,
+        "by_stem": {
+          "drums": 8.576,
+          "bass": 2.554,
+          "vocals": 6.167,
+          "guitar": 0.471,
+          "piano": 4.195,
+          "other": 0.765,
+          "fold": 7.861
+        },
+        "active_counts": {
+          "drums": 9,
+          "bass": 10,
+          "vocals": 8,
+          "guitar": 16,
+          "piano": 15,
+          "other": 6,
+          "fold": 12
+        }
+      }
+    }
+  }
+}

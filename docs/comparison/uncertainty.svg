@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="340" viewBox="0 0 840 340" role="img" aria-labelledby="title desc">
+<title id="title">How much does the recording choice matter?</title><desc id="desc">Four-stem SDR vs StemGenRT 0.7  /  Paired 95% intervals on 18 recordings</desc>
+<rect width="840" height="340" rx="16" fill="#131b28"/>
+<g font-family="Inter, DejaVu Sans, sans-serif">
+<text x="26" y="38" fill="#f4f5fa" font-size="23" font-weight="700" text-anchor="start">How much does the recording choice matter?</text>
+<text x="26" y="66" fill="#b9c6da" font-size="16" font-weight="400" text-anchor="start">Four-stem SDR vs StemGenRT 0.7  /  Paired 95% intervals on 18 recordings</text>
+<path d="M189.00 125V272" stroke="#344152"/>
+<text x="189.0" y="110" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">-0.5</text>
+<path d="M270.00 125V272" stroke="#b9c6da"/>
+<text x="270" y="110" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<path d="M351.00 125V272" stroke="#344152"/>
+<text x="351.0" y="110" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">0.5</text>
+<path d="M432.00 125V272" stroke="#344152"/>
+<text x="432" y="110" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">1</text>
+<path d="M513.00 125V272" stroke="#344152"/>
+<text x="513.0" y="110" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">1.5</text>
+<path d="M594.00 125V272" stroke="#344152"/>
+<text x="594" y="110" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">2</text>
+<path d="M675.00 125V272" stroke="#344152"/>
+<text x="675.0" y="110" fill="#b9c6da" font-size="15" font-weight="400" text-anchor="middle">2.5</text>
+<text x="26" y="156" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="start">Small</text>
+<rect x="225.61" y="148.50" width="286.74" height="3" rx="1.5" fill="#75afff"/>
+<path d="M225.61 142V158" stroke="#75afff"/>
+<path d="M512.35 142V158" stroke="#75afff"/>
+<circle cx="342.58" cy="150" r="7" fill="#75afff"/>
+<text x="814" y="156" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="end">+0.448 dB</text>
+<text x="26" y="205" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="start">Medium</text>
+<rect x="287.33" y="197.50" width="385.40" height="3" rx="1.5" fill="#75afff"/>
+<path d="M287.33 191V207" stroke="#75afff"/>
+<path d="M672.73 191V207" stroke="#75afff"/>
+<circle cx="421.96" cy="199" r="7" fill="#75afff"/>
+<text x="814" y="205" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="end">+0.938 dB</text>
+<text x="26" y="254" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="start">Quality</text>
+<rect x="293.81" y="246.50" width="407.43" height="3" rx="1.5" fill="#75afff"/>
+<path d="M293.81 240V256" stroke="#75afff"/>
+<path d="M701.24 240V256" stroke="#75afff"/>
+<circle cx="436.86" cy="248" r="7" fill="#75afff"/>
+<text x="814" y="254" fill="#f4f5fa" font-size="17" font-weight="400" text-anchor="end">+1.030 dB</text>
+<text x="26" y="309" fill="#b9c6da" font-size="16" font-weight="400" text-anchor="start">Dots show the observed difference. The vertical line at zero marks a tie.</text>
+</g></svg>
