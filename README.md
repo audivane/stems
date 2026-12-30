@@ -26,6 +26,10 @@ pip install .
 
 ## Model folders
 
+Audivane licenses the Small, Medium and Quality model weights under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The [weight notice](https://github.com/audivane/stems/blob/main/WEIGHTS-LICENSE.txt) gives attribution details. The software has a separate license.
+
+For commercial use or other terms, [request permission from Audivane](https://github.com/audivane/stems/issues). Requests are public. Omit confidential details. Separate permission applies only to uses Audivane explicitly approves.
+
 Download a complete tier folder from [Audivane/stems-v1](https://huggingface.co/Audivane/stems-v1). Weights are not bundled in the package. Point `--model` or `Separator` at a local tier folder (`small`, `medium`, or `quality`) containing `model.json` and `weights.bin`. Loading verifies `weights.bin` against the SHA-256 hash in `model.json`. With `SHA256SUMS` present, you can also check all files beforehand:
 
 ```sh

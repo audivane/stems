@@ -1,0 +1,26 @@
+Audivane Stems 1.0 model weights
+Copyright 2026 Audivane
+
+Audivane licenses the Small (R48BZS), Medium (R48BZ) and Quality (R48B)
+weights.bin files under Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0).
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en
+
+This notice applies only to the model weights. The software has its own
+license. This notice grants no rights to the audio you process.
+
+When sharing the weights, credit Audivane, link to the license and
+identify any changes. Share adaptations under the same license or an
+applicable compatible license. The license permits noncommercial use.
+
+Suggested credit
+Audivane Stems 1.0 model weights by Audivane, CC BY-NC-SA 4.0
+https://huggingface.co/Audivane/stems-v1
+
+For commercial use or other terms outside this license, request separate
+permission from Audivane through the public Stems issue tracker.
+https://github.com/audivane/stems/issues
+Keep private contact details and sensitive terms out of public issues.
+Any separate permission must be explicitly granted by Audivane and
+covers only the uses specified in that grant.
